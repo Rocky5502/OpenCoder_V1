@@ -1,0 +1,30 @@
+# Safe local configuration. The offline backend never makes network requests.
+llm:
+  backend: offline
+  model: offline-heuristic
+  temperature: 0.2
+  max_tokens: 1024
+  n_samples_for_uncertainty: 5
+
+embedding:
+  model: microsoft/unixcoder-base
+  device: cpu
+
+retrieval:
+  api_top_k: 10
+  context_top_k: 10
+  similar_code_top_k: 10
+  fused_top_k: 12
+  knowledge_uncertainty_alpha: 0.5
+  include_test_context: false
+  uncertainty_filter_quantile: 0.7
+
+uncertainty:
+  token_entropy_weight: 0.4
+  self_consistency_weight: 0.4
+  semantic_variance_weight: 0.2
+
+verification:
+  max_repair_rounds: 2
+
+cache_dir: cache

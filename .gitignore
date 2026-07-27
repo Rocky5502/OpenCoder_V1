@@ -1,0 +1,51 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*service-account*.json
+credentials*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Runtime and experiment artifacts
+/cache/
+/outputs/
+/results/
+/logs/
+*.log
+*.jsonl.tmp
+checkpoints/
+
+# Data and model caches
+/input/
+/data/
+/datasets/
+/models/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
