@@ -16,7 +16,7 @@ This repository contains the initial public implementation. It does not bundle
 third-party benchmarks, paid model outputs, private experiment records, or API
 credentials.
 
-## Framework
+## OpenCoder Framework
 
 <p align="center">
   <img src="assets/opencoder_framework.png"
