@@ -216,8 +216,15 @@ manifests, logs, caches, and committed configuration files.
 
 ## Citation
 
-Citation metadata will be added when the corresponding preprint is publicly
-available.
+@misc{sah2026whatretrieveuncertaintyretrievalaugmented,
+      title={Beyond "What to Retrieve": Uncertainty in Retrieval-Augmented Code Generation}, 
+      author={Chandan Kumar Sah and Li Zhang and Xiaoli Lian},
+      year={2026},
+      eprint={2607.24884},
+      archivePrefix={arXiv},
+      primaryClass={cs.SE},
+      url={https://arxiv.org/abs/2607.24884}, 
+}
 
 ## License
 
